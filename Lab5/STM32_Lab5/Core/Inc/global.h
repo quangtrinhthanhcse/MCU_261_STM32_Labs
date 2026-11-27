@@ -20,8 +20,8 @@
 
 extern uint8_t temp;
 extern uint8_t buffer[MAX_BUFFER_SIZE];
-extern uint8_t index_buffer;
-extern uint8_t buffer_flag;
+extern volatile uint8_t index_buffer;
+extern volatile uint8_t buffer_flag;
 
 extern uint8_t command_flag;
 extern uint8_t command_data;
